@@ -28,6 +28,7 @@ function ArtistCard({ artist }) {
         <img
           src={artist.photo}
           alt={artist.name}
+          loading="lazy"
           className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
         />
         {/* gradient overlay */}
