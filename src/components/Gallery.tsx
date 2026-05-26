@@ -5,9 +5,7 @@ import bgr2 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noi
 import bgr3 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-3.webp";
 import bgr4 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-4.webp";
 import bgr5 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-5.webp";
-import bgr6 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-6.webp";
-import bgr7 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-7.webp";
-import bgr8 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noida-8.webp";
+
 
 // BLACK & GREY SMALL
 import bgs1 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-1.webp";
@@ -18,10 +16,7 @@ import bgs5 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-
 
 // COLOUR
 import col1 from "../assets/webp/Colour/colour-tattoo-noida-1.webp";
-import col2 from "../assets/webp/Colour/colour-tattoo-noida-2.webp";
 import col3 from "../assets/webp/Colour/colour-tattoo-noida-3.webp";
-import col4 from "../assets/webp/Colour/colour-tattoo-noida-4.webp";
-import col5 from "../assets/webp/Colour/colour-tattoo-noida-5.webp";
 import col6 from "../assets/webp/Colour/colour-tattoo-noida-6.webp";
 import col7 from "../assets/webp/Colour/colour-tattoo-noida-7.webp";
 import col8 from "../assets/webp/Colour/colour-tattoo-noida-8.webp";
@@ -31,10 +26,9 @@ import fin1 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-
 import fin2 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-2.webp";
 import fin3 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-3.webp";
 import fin4 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-4.webp";
-import fin5 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-5.webp";
-import fin6 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-6.webp";
+
 import fin7 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-7.webp";
-import fin8 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-8.webp";
+
 
 // FLORAL TATTOO
 import flo1 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-1.webp";
@@ -42,9 +36,7 @@ import flo2 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-2.webp";
 import flo3 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-3.webp";
 import flo4 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-4.webp";
 import flo5 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-5.webp";
-import flo6 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-6.webp";
-import flo7 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-7.webp";
-import flo8 from "../assets/webp/Floral-tattoo/floral-tattoo-noida-8.webp";
+
 
 // HAND TATTOO
 import han1 from "../assets/webp/hand-tattoo/hand-tattoo-noida-1.webp";
@@ -58,9 +50,7 @@ import fla2 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-2.webp";
 import fla3 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-3.webp";
 import fla4 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-4.webp";
 import fla5 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-5.webp";
-import fla6 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-6.webp";
-import fla7 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-7.webp";
-import fla8 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-8.webp";
+
 
 // HINDI CALLIGRAPHY
 import hin1 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-1.webp";
@@ -68,9 +58,7 @@ import hin2 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida
 import hin3 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-3.webp";
 import hin4 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-4.webp";
 import hin5 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-5.webp";
-import hin6 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-6.webp";
-import hin7 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-7.webp";
-import hin8 from "../assets/webp/hinid-callighphy/hindi-calligraphy-tattoo-noida-8.webp";
+
 
 // MATCHING
 import mat1 from "../assets/webp/matching/matching-tattoo-noida-1.webp";
@@ -78,9 +66,7 @@ import mat2 from "../assets/webp/matching/matching-tattoo-noida-2.webp";
 import mat3 from "../assets/webp/matching/matching-tattoo-noida-3.webp";
 import mat4 from "../assets/webp/matching/matching-tattoo-noida-4.webp";
 import mat5 from "../assets/webp/matching/matching-tattoo-noida-5.webp";
-import mat6 from "../assets/webp/matching/matching-tattoo-noida-6.webp";
-import mat7 from "../assets/webp/matching/matching-tattoo-noida-7.webp";
-import mat8 from "../assets/webp/matching/matching-tattoo-noida-8.webp";
+
 
 // MINIMAL
 import min1 from "../assets/webp/minimal/minimal-tattoo-noida-1.webp";
@@ -94,9 +80,7 @@ import scr2 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-2.webp";
 import scr3 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-3.webp";
 import scr4 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-4.webp";
 import scr5 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-5.webp";
-import scr6 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-6.webp";
-import scr7 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-7.webp";
-import scr8 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-8.webp";
+
 
 // TRIBAL + ARMBAND
 import tri1 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-1.webp";
@@ -104,9 +88,7 @@ import tri2 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-2.we
 import tri3 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-3.webp";
 import tri4 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-4.webp";
 import tri5 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-5.webp";
-import tri6 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-6.webp";
-import tri7 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-7.webp";
-import tri8 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-8.webp";
+
 
 // PIERCING
 import piercing1 from "../assets/webp/piercing-noida-1.webp";
@@ -114,16 +96,13 @@ import piercing2 from "../assets/webp/piercing-noida-2.webp";
 import piercing3 from "../assets/webp/piercing-noida-3.webp";
 import piercing4 from "../assets/webp/piercing-noida-4.webp";
 import piercing5 from "../assets/webp/piercing-noida-5.webp";
-import piercing6 from "../assets/webp/piercing-noida-6.webp";
-import piercing7 from "../assets/webp/piercing-noida-7.webp";
-import piercing8 from "../assets/webp/piercing-noida-8.webp";
 
 
 const TATTOO_CATEGORIES = [
   {
     name: "Black & Grey Realism",
     cover: bgr1,
-    photos: [bgr1, bgr2, bgr3, bgr4, bgr5, bgr6, bgr7, bgr8],
+    photos: [bgr1, bgr2, bgr3, bgr4, bgr5],
   },
   {
     name: "Black & Grey Small",
@@ -133,22 +112,22 @@ const TATTOO_CATEGORIES = [
   {
     name: "Colour",
     cover: col1,
-    photos: [col1, col2, col3, col4, col5, col6, col7, col8],
+    photos: [col1, col3, col6, col7, col8],
   },
   {
     name: "Fineline + Mandala",
     cover: fin7,
-    photos: [fin1, fin2, fin3, fin4, fin5, fin6, fin7, fin8],
+    photos: [fin1, fin2, fin3, fin4, fin7],
   },
   {
     name: "Flash Tattoo",
     cover: fla5,
-    photos: [fla1, fla2, fla3, fla4, fla5, fla6, fla7, fla8],
+    photos: [fla1, fla2, fla3, fla4, fla5],
   },
   {
     name: "Floral Tattoo",
     cover: flo1,
-    photos: [flo1, flo2, flo3, flo4, flo5, flo6, flo7, flo8],
+    photos: [flo1, flo2, flo3, flo4, flo5],
   },
   {
     name: "Hand Tattoos",
@@ -158,12 +137,12 @@ const TATTOO_CATEGORIES = [
   {
     name: "Hindi Calligraphy",
     cover: hin1,
-    photos: [hin1, hin2, hin3, hin4, hin5, hin6, hin7, hin8],
+    photos: [hin1, hin2, hin3, hin4, hin5],
   },
   {
     name: "Matching",
     cover: mat1,
-    photos: [mat1, mat2, mat3, mat4, mat5, mat6, mat7, mat8],
+    photos: [mat1, mat2, mat3, mat4, mat5],
   },
   {
     name: "Minimal",
@@ -173,12 +152,12 @@ const TATTOO_CATEGORIES = [
   {
     name: "Scripted Tattoos",
     cover: scr1,
-    photos: [scr1, scr2, scr3, scr4, scr5, scr6, scr7, scr8],
+    photos: [scr1, scr2, scr3, scr4, scr5],
   },
   {
     name: "Tribal + Armband",
     cover: tri4,
-    photos: [tri1, tri2, tri3, tri4, tri5, tri6, tri7, tri8],
+    photos: [tri1, tri2, tri3, tri4, tri5],
   },
 ];
 
@@ -187,10 +166,7 @@ const PIERCING_PHOTOS = [
   piercing2,
   piercing3,
   piercing4,
-  piercing5,
-  piercing6,
-  piercing7,
-  piercing8,
+  piercing5
 ];
 
 type Tab = "tattoo" | "piercing";
@@ -200,13 +176,7 @@ export function Gallery() {
   const [openCat, setOpenCat] = useState<number | null>(null);
   const [lightbox, setLightbox] = useState<{ list: string[]; i: number } | null>(null);
   
-  // const handleTabChange = useCallback((t: Tab) => {
-  //   setLightbox(null);
-  //   setOpenCat(null);
-  //   setTab(t);
-  //   document.body.style.overflow = "";
-  // }, []);
-  // keyboard navigation for lightbox
+  
   useEffect(() => {
     if (!lightbox) return;
     const onKey = (e: KeyboardEvent) => {
