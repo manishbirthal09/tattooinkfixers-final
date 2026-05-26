@@ -1,15 +1,23 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import path from 'path'
 export default defineConfig({
   plugins: [react(),tailwindcss(),],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+  },
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
-        },
-        assetFileNames: (assetInfo) => {
+        manualChunks: (id) => {
+  if (id.includes('node_modules')) {
+    return 'vendor';
+  }
+},
+        assetFileNames: (assetInfo : { name?: string }) => {
           // Keep image names meaningful for SEO
           if (/\.(jpg|jpeg|png|webp|avif)$/i.test(assetInfo.name ?? '')) {
             return 'assets/images/[name]-[hash][extname]';
@@ -22,7 +30,7 @@ export default defineConfig({
     chunkSizeWarningLimit: 1000,
   },
   // Image optimization hint
-  assetsInclude: ['**/*.jpg', '**/*.png', '**/*.webp'],
+  assetsInclude: ['**/*.webp', '**/*.webp', '**/*.webp'],
 })
 // import { defineConfig } from 'vite'
 // import react from '@vitejs/plugin-react'
