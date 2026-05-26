@@ -7,7 +7,7 @@ const artists = [
     name: "Ryan Halder",
     bio: "The creative force behind TattooInkFixers. Specializing in black & grey realism and portrait work, Ryan brings every client's vision to life with precision and passion.",
     instagram: "https://www.instagram.com/ryantattoo4u/?hl=en",
-    photo: "/images/Ryanhalder.jpg",
+    photo: "/images/Ryanhalder.webp",
   },
   {
     id: "02",
@@ -15,7 +15,7 @@ const artists = [
     name: "Khushi Shahi Halder",
     bio: "A creative artist with an eye for detail and elegance. Khushi specializes in floral, fine line, and mandala work — turning delicate ideas into timeless skin art.",
     instagram: "https://www.instagram.com/tattoo_by_kay/?hl=en",
-    photo: "/images/Khushishahihalder.jpg",
+    photo: "/images/Khushishahihalder.webp",
   },
 ];
 
@@ -28,7 +28,7 @@ function ArtistCard({ artist }) {
         <img
           src={artist.photo}
           alt={artist.name}
-          loading="lazy"
+          loading="eager"
           className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
         />
         {/* gradient overlay */}
