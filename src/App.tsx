@@ -237,7 +237,7 @@ useEffect(() => {
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(oklch(0.58_0.19_25/0.05)_1px,transparent_1px),linear-gradient(90deg,oklch(0.58_0.19_25/0.05)_1px,transparent_1px)] bg-size-[80px_80px]" />
 
         <div className="absolute right-0 top-0 bottom-0 w-1/2 hidden md:block overflow-hidden">
-          <img src={heroImg} alt="Tiger tattoo by TattooInkFixers" className="w-full h-full object-cover object-top" style={{ filter: "grayscale(15%) brightness(0.65)" }} />
+          <img src={heroImg} alt="Tiger tattoo by TattooInkFixers" loading="lazy" className="w-full h-full object-cover object-top" style={{ filter: "grayscale(15%) brightness(0.65)" }} />
           <div className="absolute inset-0 bg-linear-to-r from-background via-transparent to-background/60" />
           <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background" />
         </div>
@@ -364,6 +364,7 @@ useEffect(() => {
               <img
                 src={s.img}
                 alt={s.name}
+                loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ filter: "grayscale(0.4) brightness(0.65) contrast(1.1)" }}
               />
@@ -636,6 +637,7 @@ function AboutSection() {
             <img
               key={src}
               src={src}
+              loading="lazy"
               alt={`TattooInkFixers studio interior ${i + 1}`}
               className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
               style={{ opacity: idx === i ? 1 : 0 }}

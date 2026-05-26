@@ -292,13 +292,7 @@ export function Gallery() {
   className="absolute inset-0"
   style={{ background: "linear-gradient(to top, rgba(192,57,43,0.45), transparent 65%)" }}
 />
-              {/* <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/30 to-transparent" />
-              <div
-                className="absolute inset-0 transition-opacity duration-500 opacity-0 group-hover:opacity-100"
-                style={{
-                  background: "linear-gradient(to top, rgba(192,57,43,0.55), transparent 70%)",
-                }}
-              /> */}
+              
               <div
                 className="absolute top-3 left-3 text-[10px] tracking-[0.3em] text-ink uppercase"
                 style={{ fontFamily: "Courier New, monospace" }}
@@ -426,6 +420,7 @@ export function Gallery() {
           <img
             src={lightbox.list[lightbox.i]}
             alt=""
+            loading="lazy"
             onClick={(e) => e.stopPropagation()}
             className="max-w-[90vw] max-h-[85vh] object-contain"
           />
