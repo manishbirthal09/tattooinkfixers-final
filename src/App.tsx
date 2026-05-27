@@ -359,7 +359,7 @@ useEffect(() => {
               <img
                 src={s.img}
                 alt={s.name}
-                loading="lazy"
+                loading="eager"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ filter: "grayscale(0.4) brightness(0.65) contrast(1.1)" }}
               />
@@ -415,7 +415,7 @@ useEffect(() => {
               data-cursor-hover
               className="relative aspect-9/16 overflow-hidden border border-border hover:border-ink hover:scale-[1.02] transition-all duration-300 group reveal bg-black brightness-75"
             >
-              <AutoplayReel src={src} duration={15} />
+              <AutoplayReel src={src} duration={10} />
               <div className="absolute inset-0 bg-linear-to-t from-background/85 to-transparent opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-end p-4">
                 <div className="w-12 h-12 border-2 border-ink rounded-full flex items-center justify-center bg-ink/20 mb-2">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" className="text-foreground">

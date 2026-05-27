@@ -253,6 +253,7 @@ export function Gallery() {
               <img
                 src={c.cover}
                 alt={`${c.name} tattoo by TattooInkFixers Noida`}
+                loading="eager"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ filter: "grayscale(0.3) brightness(0.7)" }}
               />
@@ -314,7 +315,7 @@ export function Gallery() {
                 <img
                   src={src}
                   alt={`${TATTOO_CATEGORIES[openCat].name} tattoo design - TattooInkFixers Sector 27 Noida`}
-                  loading="lazy"
+                
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
             <div className="absolute inset-0 bg-linear-to-t from-ink/30 to-transparent" />
@@ -337,7 +338,7 @@ export function Gallery() {
               <img
                 src={src}
                 alt={`Piercing ${i + 1}`}
-                loading="lazy"
+                loading="eager"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ filter: " grayscale(0.3) brightness(0.7)" }}
               />
