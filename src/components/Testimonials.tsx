@@ -54,17 +54,17 @@ const REVIEWS = [
 const ROW_1 = REVIEWS.slice(0, 5);
 const ROW_2 = REVIEWS.slice(5, 10);
 
-function Stars() {
-  return (
-    <div className="flex gap-1 mb-3" aria-label="5 stars">
-      {Array.from({ length: 5 }).map((_, i) => (
-        <svg key={i} width="14" height="14" viewBox="0 0 24 24" fill="#c0392b">
-          <path d="M12 2l2.9 7.1L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-.9L12 2z" />
-        </svg>
-      ))}
-    </div>
-  );
-}
+// function Stars() {
+//   return (
+//     <div className="flex gap-1 mb-3" aria-label="5 stars">
+//       {Array.from({ length: 5 }).map((_, i) => (
+//         <svg key={i} width="14" height="14" viewBox="0 0 24 24" fill="#c0392b">
+//           <path d="M12 2l2.9 7.1L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-.9L12 2z" />
+//         </svg>
+//       ))}
+//     </div>
+//   );
+// }
 
 function Card({ r }: { r: (typeof REVIEWS)[number] }) {
   const initial = r.name.charAt(0).toUpperCase();
