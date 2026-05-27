@@ -8,18 +8,18 @@ import bgr5 from "../assets/webp/Black&Gray-Reasim/black-grey-realism-tattoo-noi
 
 
 // BLACK & GREY SMALL
-import bgs1 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-1.webp";
-import bgs2 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-2.webp";
-import bgs3 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-3.webp";
-import bgs4 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-4.webp";
-import bgs5 from "../assets/webp/Black&gray-small/black-grey-small-tattoo-noida-5.webp";
+import bgs1 from "../assets/webp/Abstract-tattoo/abstract-tattoo-noida-1.webp";
+import bgs2 from "../assets/webp/Abstract-tattoo/abstract-tattoo-noida-2.webp";
+import bgs3 from "../assets/webp/Abstract-tattoo/abstract-tattoo-noida-3.webp";
+import bgs4 from "../assets/webp/Abstract-tattoo/abstract-tattoo-noida-4.webp";
+import bgs5 from "../assets/webp/Abstract-tattoo/abstract-tattoo-noida-5.webp";
 
 // COLOUR
 import col1 from "../assets/webp/Colour/colour-tattoo-noida-1.webp";
 import col3 from "../assets/webp/Colour/colour-tattoo-noida-3.webp";
-import col6 from "../assets/webp/Colour/colour-tattoo-noida-6.webp";
-import col7 from "../assets/webp/Colour/colour-tattoo-noida-7.webp";
-import col8 from "../assets/webp/Colour/colour-tattoo-noida-8.webp";
+import col6 from "../assets/webp/Colour/colour-tattoo-noida-2.webp";
+import col7 from "../assets/webp/Colour/colour-tattoo-noida-4.webp";
+import col8 from "../assets/webp/Colour/colour-tattoo-noida-5.webp";
 
 // FINELINE + MANDALA
 import fin1 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-1.webp";
@@ -27,7 +27,7 @@ import fin2 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-
 import fin3 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-3.webp";
 import fin4 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-4.webp";
 
-import fin7 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-7.webp";
+import fin7 from "../assets/webp/Fineline+mandala/fineline-mandala-tattoo-noida-5.webp";
 
 
 // FLORAL TATTOO
@@ -43,6 +43,7 @@ import han1 from "../assets/webp/hand-tattoo/hand-tattoo-noida-1.webp";
 import han2 from "../assets/webp/hand-tattoo/hand-tattoo-noida-2.webp";
 import han3 from "../assets/webp/hand-tattoo/hand-tattoo-noida-3.webp";
 import han4 from "../assets/webp/hand-tattoo/hand-tattoo-noida-4.webp";
+import han5 from "../assets/webp/hand-tattoo/hand-tattoo-noida-5.webp";
 
 // FLASH TATTOO
 import fla1 from "../assets/webp/Flash-tattoo/flash-tattoo-noida-1.webp";
@@ -73,6 +74,7 @@ import min1 from "../assets/webp/minimal/minimal-tattoo-noida-1.webp";
 import min2 from "../assets/webp/minimal/minimal-tattoo-noida-2.webp";
 import min3 from "../assets/webp/minimal/minimal-tattoo-noida-3.webp";
 import min4 from "../assets/webp/minimal/minimal-tattoo-noida-4.webp";
+import min5 from "../assets/webp/minimal/minimal-tattoo-noida-5.webp";
 
 // SCRIPTED TATTOO
 import scr1 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-1.webp";
@@ -83,11 +85,11 @@ import scr5 from "../assets/webp/scripted-tattoo/scripted-tattoo-noida-5.webp";
 
 
 // TRIBAL + ARMBAND
-import tri1 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-1.webp";
-import tri2 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-2.webp";
-import tri3 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-3.webp";
-import tri4 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-4.webp";
-import tri5 from "../assets/webp/tribal+armband/tribal-armband-tattoo-noida-5.webp";
+import tri1 from "../assets/webp/Small-fineline-tattoo/small-fineline-tattoo-noida-1.webp";
+import tri2 from "../assets/webp/Small-fineline-tattoo/small-fineline-tattoo-noida-2.webp";
+import tri3 from "../assets/webp/Small-fineline-tattoo/small-fineline-tattoo-noida-3.webp";
+import tri4 from "../assets/webp/Small-fineline-tattoo/small-fineline-tattoo-noida-4.webp";
+import tri5 from "../assets/webp/Small-fineline-tattoo/small-fineline-tattoo-noida-5.webp";
 
 
 // PIERCING
@@ -105,7 +107,7 @@ const TATTOO_CATEGORIES = [
     photos: [bgr1, bgr2, bgr3, bgr4, bgr5],
   },
   {
-    name: "Black & Grey Small",
+    name: "Abstract",
     cover: bgs1,
     photos: [bgs1, bgs2, bgs3, bgs4, bgs5],
   },
@@ -132,7 +134,7 @@ const TATTOO_CATEGORIES = [
   {
     name: "Hand Tattoos",
     cover: han1,
-    photos: [han1, han2, han3, han4],
+    photos: [han1, han2, han3, han4, han5],
   },
   {
     name: "Hindi Calligraphy",
@@ -147,7 +149,7 @@ const TATTOO_CATEGORIES = [
   {
     name: "Minimal",
     cover: min1,
-    photos: [min1, min2, min3, min4],
+    photos: [min1, min2, min3, min4, min5],
   },
   {
     name: "Scripted Tattoos",
@@ -155,7 +157,7 @@ const TATTOO_CATEGORIES = [
     photos: [scr1, scr2, scr3, scr4, scr5],
   },
   {
-    name: "Tribal + Armband",
+    name: "Small Fineline",
     cover: tri4,
     photos: [tri1, tri2, tri3, tri4, tri5],
   },
@@ -325,7 +327,50 @@ export function Gallery() {
         </div>
       )}
 
-      {/* PIERCING TAB */}
+
+
+
+{/* PIERCING TAB */}
+{tab === "piercing" && (
+  <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 animate-in fade-in duration-500">
+    {PIERCING_PHOTOS.map((src, i) => (
+      <button
+        key={i}
+        data-cursor-hover
+        onClick={() => openLightbox(PIERCING_PHOTOS, i)}
+        className="group relative aspect-4/5 overflow-hidden border border-ink/20 bg-card active:scale-95 transition-transform duration-150"
+      >
+        <img
+          src={src}
+          alt={`Piercing ${i + 1} - TattooInkFixers Noida`}
+          loading="eager"
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          style={{ filter: "grayscale(0.3) brightness(0.7)" }}
+        />
+
+        {/* Dark gradient — same as tattoo */}
+        <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/30 to-transparent" />
+
+        {/* Red gradient — always visible, same as tattoo */}
+        <div
+          className="absolute inset-0"
+          style={{ background: "linear-gradient(to top, rgba(192,57,43,0.45), transparent 65%)" }}
+        />
+
+        {/* Number badge — same as tattoo */}
+        <div
+          className="absolute top-3 left-3 text-[10px] tracking-[0.3em] text-ink uppercase"
+          style={{ fontFamily: "Courier New, monospace" }}
+        >
+          {String(i + 1).padStart(2, "0")}
+        </div>
+
+        
+      </button>
+    ))}
+  </div>
+)}
+      {/* PIERCING TAB
       {tab === "piercing" && (
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 animate-in fade-in duration-500">
           {PIERCING_PHOTOS.map((src, i) => (
@@ -352,7 +397,7 @@ export function Gallery() {
             </button>
           ))}
         </div>
-      )}
+      )} */}
 
       {/* LIGHTBOX */}
       {lightbox && (
