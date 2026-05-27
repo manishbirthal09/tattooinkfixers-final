@@ -242,7 +242,7 @@ useEffect(() => {
           <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background" />
         </div>
 
-        <div className="relative z-10 max-w-2xl pt-24 md:pt-0 overflow-hidden">
+        <div className="relative z-10 max-w-2xl pt-24 md:pt-0 ">
           <div className="text-[10px] tracking-[0.4em] font-bold text-ink uppercase mb-6 anim-slide-up" style={{ animationDelay: "0.2s" }}>
             ✦ Since 2015 · Sector 28, Noida
           </div>
@@ -432,6 +432,18 @@ useEffect(() => {
             </div>
           ))}
         </div>
+        {/* Instagram Link */}
+<div className="text-center mt-10">
+  <a
+    href="https://www.instagram.com/tattooinkfixersofficial/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-[11px] tracking-[0.3em] uppercase transition-opacity hover:opacity-70"
+    style={{ color: "#c0392b" }}
+  >
+    ✦ View on Instagram
+  </a>
+</div>
       </section>
 
       {/* BOOKING */}
