@@ -537,7 +537,7 @@ useEffect(() => {
           TATTOO<span className="text-ink">INK</span>FIXERS
         </div>
         <div className="text-[11px] text-muted-foreground">
-          © 2026 TattooInkFixers · Sector 28, Noida
+          © 2026 TattooInkFixers · Sector 18, Noida
         </div>
         <div className="flex gap-5">
           {[
@@ -653,7 +653,7 @@ function AboutSection() {
           <div className="absolute inset-0 pointer-events-none bg-linear-to-t from-background/40 via-transparent to-transparent" />
           <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between z-10">
             <span className="text-[10px] tracking-[0.3em] uppercase text-foreground/80 backdrop-blur-sm bg-background/40 px-2 py-1 border border-foreground/15">
-              Studio · Sector 28 Noida
+              Studio · Sector 18 Noida
             </span>
             <div className="flex gap-1.5">
               {STUDIO_PHOTOS.map((_, i) => (
