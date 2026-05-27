@@ -253,7 +253,6 @@ export function Gallery() {
               <img
                 src={c.cover}
                 alt={`${c.name} tattoo by TattooInkFixers Noida`}
-                loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 style={{ filter: "grayscale(0.3) brightness(0.7)" }}
               />

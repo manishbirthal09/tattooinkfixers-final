@@ -116,7 +116,9 @@ section {
 }
 .marquee-track { animation: marqueeScroll 35s linear infinite; }
 .marquee-track:hover { animation-play-state: paused; }
-
+@media (max-width: 768px) {
+  .marquee-track { animation-duration: 18s; }
+}
 @keyframes testimonialScroll {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }

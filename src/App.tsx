@@ -242,14 +242,14 @@ useEffect(() => {
           <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background" />
         </div>
 
-        <div className="relative z-10 max-w-2xl pt-24 md:pt-0">
-          <div className="text-[10px] tracking-[0.4em] text-ink uppercase mb-6 anim-slide-up" style={{ animationDelay: "0.2s" }}>
-            ✦ Since 2015 · Sector 27, Noida
+        <div className="relative z-10 max-w-2xl pt-24 md:pt-0 overflow-hidden">
+          <div className="text-[10px] tracking-[0.4em] font-bold text-ink uppercase mb-6 anim-slide-up" style={{ animationDelay: "0.2s" }}>
+            ✦ Since 2015 · Sector 28, Noida
           </div>
-          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl leading-[1.05] mb-2 anim-slide-up" style={{ animationDelay: "0.4s" }}>
+          <h1 className="font-display text-4xl md:text-6xl lg:text-[5.1rem] leading-[1.05] mb-2 anim-slide-up" style={{ animationDelay: "0.4s" }}>
             
-           TATTOO <span className="text-ink">INK</span>
-            <br />
+           TATTOO<span className="text-ink">INK</span>
+            
             <span className="text-stroke">FIXERS</span>
           </h1>
           <p className="font-accent text-xl md:text-2xl tracking-[0.4em] text-muted-foreground mb-8 anim-slide-up" style={{ animationDelay: "0.6s" }}>
@@ -300,7 +300,7 @@ useEffect(() => {
       <section className="py-20 px-6 md:px-12 border-y border-ink/40 flex justify-center items-center gap-8 md:gap-0 flex-wrap md:flex-nowrap bg-linear-to-r from-transparent via-ink/5 to-transparent max-w-6xl mx-auto">
         {[
           ["10+", "Years"],
-          ["1000+", "Clients"],
+          ["50k+", "Tattoos Inked"],
           ["100%", "Custom Work"],
         ].map(([n, l], i, arr) => (
           <div key={l} className="text-center reveal flex-1 min-w-35 relative">
@@ -499,7 +499,7 @@ useEffect(() => {
         <div className="max-w-md reveal">
           <h3 className="font-display text-xl md:text-2xl mb-4">Find the Studio</h3>
           {[
-            [<svg key="loc" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>, "Sector 27, Noida, Uttar Pradesh, India"],
+            [<svg key="loc" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>, "Near metro station sector 18 Noida, Uttar Pradesh"],
             [<svg key="time" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>, "Open daily · 11 AM – 10 PM"],
             [<svg key="phone" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.77 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6.29 6.29l1.06-1.06a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>, "Call - 9354714279 or 9953698262"],
             [<svg key="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>, "Founded by @ryantattoo4u · Est. 2015"],
@@ -530,7 +530,7 @@ useEffect(() => {
           TATTOO<span className="text-ink">INK</span>FIXERS
         </div>
         <div className="text-[11px] text-muted-foreground">
-          © 2026 TattooInkFixers · Sector 27, Noida
+          © 2026 TattooInkFixers · Sector 28, Noida
         </div>
         <div className="flex gap-5">
           {[
@@ -610,7 +610,7 @@ function AboutSection() {
           </div>
           <h2 className="font-display text-4xl md:text-6xl leading-[1.05] mb-8">
             
-           Tattoo <span className="text-ink">Ink</span>Fixers
+           Tattoo<span className="text-ink">Ink</span>Fixers
           </h2>
           <div className="space-y-5 text-sm md:text-[15px] leading-[1.85] text-foreground/75">
             <p>One of the leading custom tattoo studios in Noida.</p>
@@ -646,7 +646,7 @@ function AboutSection() {
           <div className="absolute inset-0 pointer-events-none bg-linear-to-t from-background/40 via-transparent to-transparent" />
           <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between z-10">
             <span className="text-[10px] tracking-[0.3em] uppercase text-foreground/80 backdrop-blur-sm bg-background/40 px-2 py-1 border border-foreground/15">
-              Studio · Sector 27 Noida
+              Studio · Sector 28 Noida
             </span>
             <div className="flex gap-1.5">
               {STUDIO_PHOTOS.map((_, i) => (
