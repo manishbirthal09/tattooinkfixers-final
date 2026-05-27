@@ -22,14 +22,9 @@ import studio4 from "./assets/webp/studio-4.webp";
 const STUDIO_PHOTOS = [studio1, studio2, studio3, studio4];
 
 const MARQUEE_ITEMS = [
-  "Fix. Create. Transform.",
-  "1000+ Clients",
-  "Custom Tattoos",
-  "Fine Line Work",
-  "Portrait Realism",
-  "Piercing",
-  "Tattoo Training",
-  "Sector 27 Noida",
+  "Fix",
+  "Create", 
+  "Transform",
 ];
 
 // type Tile = { src: string; style: string; title: string; year: string; area: string; featured?: boolean };
@@ -244,7 +239,7 @@ useEffect(() => {
 
         <div className="relative z-10 max-w-2xl pt-24 md:pt-0 ">
           <div className="text-[10px] tracking-[0.4em] font-bold text-ink uppercase mb-6 anim-slide-up" style={{ animationDelay: "0.2s" }}>
-            ✦ Since 2015 · Sector 28, Noida
+            ✦ Since 2015 · Sector 18, Noida
           </div>
           <h1 className="font-display text-4xl md:text-6xl lg:text-[5.1rem] leading-[1.05] mb-2 anim-slide-up" style={{ animationDelay: "0.4s" }}>
             
@@ -278,7 +273,7 @@ useEffect(() => {
       {/* MARQUEE STRIP */}
       <section aria-label="Studio highlights" className="bg-black border-y border-ink/30 overflow-hidden py-5">
         <div className="flex whitespace-nowrap marquee-track">
-          {Array.from({ length: 2 }).map((_, dup) => (
+          {Array.from({ length: 6 }).map((_, dup) => (
             <div key={dup} className="flex shrink-0 items-center" aria-hidden={dup === 1}>
               {MARQUEE_ITEMS.map((item, i) => (
                 <span key={`${dup}-${i}`} className="flex items-center">
