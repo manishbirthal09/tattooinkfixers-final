@@ -25,7 +25,7 @@ const MARQUEE_ITEMS = [
     "Portrait Realism",
     "Piercing",
     "Tattoo Training",
-    "Sector 27 Noida",
+    "Sector 18 Noida",
 ];
 // type Tile = { src: string; style: string; title: string; year: string; area: string; featured?: boolean };
 // const PORTFOLIO: Tile[] = [
@@ -55,13 +55,13 @@ export default function App() {
                 "url": "https://www.tattooinkfixers.com",
                 "logo": "https://www.tattooinkfixers.com/logo.webp",
                 "image": "https://www.tattooinkfixers.com/og-image.webp",
-                "description": "Top-rated tattoo studio in Sector 27, Noida offering custom tattoos, black & grey realism, fine line, cover-ups, and piercing services since 2015.",
+                "description": "Top-rated tattoo studio in Sector 18, Noida offering custom tattoos, black & grey realism, fine line, cover-ups, and piercing services since 2015.",
                 "foundingDate": "2015",
                 "priceRange": "₹₹",
                 "telephone": "+919354714279",
                 "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "Sector 27",
+                    "streetAddress": "Sector 18",
                     "addressLocality": "Noida",
                     "addressRegion": "Uttar Pradesh",
                     "postalCode": "201301",
@@ -106,7 +106,7 @@ export default function App() {
                         "name": "Where is TattooInkFixers located?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "TattooInkFixers is located in Sector 27, Noida, Uttar Pradesh, India. Open daily 11 AM to 10 PM."
+                            "text": "TattooInkFixers is located in Sector 18, Noida, Uttar Pradesh, India. Open daily 11 AM to 10 PM."
                         }
                     },
                     {
@@ -197,7 +197,7 @@ export default function App() {
 
         <div className="relative z-10 max-w-2xl pt-24 md:pt-0">
           <div className="text-[10px] tracking-[0.4em] text-ink uppercase mb-6 anim-slide-up" style={{ animationDelay: "0.2s" }}>
-            ✦ Since 2015 · Sector 27, Noida
+            ✦ Since 2015 · Sector 18, Noida
           </div>
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl leading-[1.05] mb-2 anim-slide-up" style={{ animationDelay: "0.4s" }}>
             
@@ -285,7 +285,7 @@ export default function App() {
     <li>Fine Line Tattoos Noida</li>
     <li>Portrait Tattoos Noida</li>
     <li>Cover Up Tattoos Noida</li>
-    <li>Piercing Noida Sector 27</li>
+    <li>Piercing Noida Sector 18</li>
     <li>Tattoo Training Noida</li>
     <li>Matching Tattoos Noida</li>
     <li>Tribal Armband Tattoos Noida</li>
@@ -404,7 +404,7 @@ export default function App() {
         <div className="max-w-md reveal">
           <h3 className="font-display text-xl md:text-2xl mb-4">Find the Studio</h3>
           {[
-            [<svg key="loc" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>, "Sector 27, Noida, Uttar Pradesh, India"],
+            [<svg key="loc" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>, "Sector 18, Noida, Uttar Pradesh, India"],
             [<svg key="time" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>, "Open daily · 11 AM – 10 PM"],
             [<svg key="phone" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.77 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6.29 6.29l1.06-1.06a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>, "Call - 9354714279 or 9953698262"],
             [<svg key="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>, "Founded by @ryantattoo4u · Est. 2015"],
@@ -428,7 +428,7 @@ export default function App() {
           TATTOO<span className="text-ink">INK</span>FIXERS
         </div>
         <div className="text-[11px] text-muted-foreground">
-          © 2026 TattooInkFixers · Sector 27, Noida
+          © 2026 TattooInkFixers · Sector 18, Noida
         </div>
         <div className="flex gap-5">
           {[
@@ -507,7 +507,7 @@ function AboutSection() {
           <div className="absolute inset-0 pointer-events-none bg-linear-to-t from-background/40 via-transparent to-transparent"/>
           <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between z-10">
             <span className="text-[10px] tracking-[0.3em] uppercase text-foreground/80 backdrop-blur-sm bg-background/40 px-2 py-1 border border-foreground/15">
-              Studio · Sector 27 Noida
+              Studio · Sector 18 Noida
             </span>
             <div className="flex gap-1.5">
               {STUDIO_PHOTOS.map((_, i) => (<span key={i} className={`h-1 transition-all duration-500 ${idx === i ? "w-6 bg-ink" : "w-3 bg-foreground/30"}`}/>))}

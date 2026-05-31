@@ -59,13 +59,13 @@ const [activeSection, setActiveSection] = useState("hero");
         "url": "https://www.tattooinkfixers.com",
         "logo": "https://www.tattooinkfixers.com/logo.webp",
         "image": "https://www.tattooinkfixers.com/og-image.webp",
-        "description": "Top-rated tattoo studio in Sector 27, Noida offering custom tattoos, black & grey realism, fine line, cover-ups, and piercing services since 2015.",
+        "description": "Top-rated tattoo studio in Sector 18, Noida offering custom tattoos, black & grey realism, fine line, cover-ups, and piercing services since 2015.",
         "foundingDate": "2015",
         "priceRange": "₹₹",
         "telephone": "+919354714279",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Sector 27",
+          "streetAddress": "Sector 18",
           "addressLocality": "Noida",
           "addressRegion": "Uttar Pradesh",
           "postalCode": "201301",
@@ -110,7 +110,7 @@ const [activeSection, setActiveSection] = useState("hero");
             "name": "Where is TattooInkFixers located?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "TattooInkFixers is located in Sector 27, Noida, Uttar Pradesh, India. Open daily 11 AM to 10 PM."
+              "text": "TattooInkFixers is located in Sector 18, Noida, Uttar Pradesh, India. Open daily 11 AM to 10 PM."
             }
           },
           {
@@ -335,7 +335,7 @@ useEffect(() => {
     <li>Fine Line Tattoos Noida</li>
     <li>Portrait Tattoos Noida</li>
     <li>Cover Up Tattoos Noida</li>
-    <li>Piercing Noida Sector 27</li>
+    <li>Piercing Noida Sector 18</li>
     <li>Tattoo Training Noida</li>
     <li>Matching Tattoos Noida</li>
     <li>Tribal Armband Tattoos Noida</li>

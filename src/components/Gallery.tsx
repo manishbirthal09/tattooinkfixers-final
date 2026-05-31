@@ -316,7 +316,7 @@ export function Gallery() {
               >
                 <img
                   src={src}
-                  alt={`${TATTOO_CATEGORIES[openCat].name} tattoo design - TattooInkFixers Sector 27 Noida`}
+                  alt={`${TATTOO_CATEGORIES[openCat].name} tattoo design - TattooInkFixers Sector 18 Noida`}
                 
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
