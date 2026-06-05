@@ -6,7 +6,7 @@ import sitemap from 'vite-plugin-sitemap'
 
 // Apne saare routes yahan list karo
 const routes = [
-  '/',
+  
   '/about',
   '/services',
   '/gallery',
@@ -21,8 +21,9 @@ export default defineConfig({
     sitemap({
       hostname: 'https://tattooinkfixers.com',
       dynamicRoutes: routes,
-      // Optional: specific pages ko exclude karna ho toh
-      // exclude: ['/admin'],
+      changefreq: 'weekly',   // daily over-claim lagta hai Google ko
+  priority: 0.8,
+  
     }),
   ],
   resolve: {
