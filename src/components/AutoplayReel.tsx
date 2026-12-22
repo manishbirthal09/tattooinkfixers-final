@@ -2,14 +2,11 @@ import { useEffect, useRef } from "react";
 
 interface Props {
   src: string;
-  /** Seconds to autoplay before pausing back to first frame. Default 3. */
+  
   duration?: number;
 }
 
-/**
- * On scroll-into-view, plays the video for `duration` seconds (muted, looped),
- * then pauses and resets. Tap/hover to play again on user gesture.
- */
+
 export function AutoplayReel({ src, duration = 3 }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
 

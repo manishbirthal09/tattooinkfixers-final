@@ -7,10 +7,7 @@ import Artists from "./components/Artists";
 import heroImg from "./assets/webp/hero-image.webp";
 import tigerImg from "./assets/webp/tattoo-tiger.webp";
 import piercing1 from "./assets/webp/piercing-noida-1.webp";
-// import lionImg from "./assets/webp/tattoo-lion.webp";
-// import treeImg from "./assets/webp/tattoo-tree.webp";
-// import galaxyImg from "./assets/webp/tattoo-galaxy.webp";
-// import trishulImg from "./assets/webp/tattoo-trishul.webp";
+
 import logoCat from "./assets/webp/logo-cat.webp";
 import studio1 from "./assets/webp/studio-1.webp";
 import studio2 from "./assets/webp/studio-2.webp";
@@ -27,14 +24,7 @@ const MARQUEE_ITEMS = [
     "Tattoo Training",
     "Sector 18 Noida",
 ];
-// type Tile = { src: string; style: string; title: string; year: string; area: string; featured?: boolean };
-// const PORTFOLIO: Tile[] = [
-//   { src: tigerImg,   style: "Black & Grey · Realism", title: "Roaring Tiger",   year: "'25", area: "md:col-start-1 md:col-end-8  md:row-start-1 md:row-end-7",  featured: true },
-//   { src: lionImg,    style: "Geometric",              title: "Lion of Light",   year: "'25", area: "md:col-start-9 md:col-end-13 md:row-start-2 md:row-end-9" },
-//   { src: trishulImg, style: "Mythological",           title: "Maa Trishul",     year: "'24", area: "md:col-start-1 md:col-end-4  md:row-start-7 md:row-end-11" },
-//   { src: galaxyImg,  style: "Watercolor",             title: "Cosmic Trishul",  year: "'24", area: "md:col-start-4 md:col-end-7  md:row-start-7 md:row-end-11" },
-//   { src: treeImg,    style: "Abstract · Music",       title: "Tree of Sound",   year: "'25", area: "md:col-start-7 md:col-end-13 md:row-start-9 md:row-end-11" },
-// ];
+
 const SERVICES = [
     { n: "01", name: "Custom Tattoo", subtitle: "Fine Line · Realism · Portrait", img: tigerImg },
     { n: "02", name: "Piercing", subtitle: "Safe · Sterile · Stylish", img: piercing1 },
@@ -143,7 +133,7 @@ export default function App() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}/>
       <CursorFollower />
 
-      {/* NAV */}
+      
       <nav className="fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-5 flex justify-between items-center bg-linear-to-b from-background/95 to-transparent">
         <a href="#hero" className="flex items-center gap-2.5">
           <img src={logoCat} alt="TattooInkFixers logo" className="h-8 w-8 md:h-9 md:w-9 object-contain" style={{ filter: "invert(1)" }}/>
@@ -152,7 +142,7 @@ export default function App() {
           </span>
         </a>
 
-        {/* Desktop Nav Links */}
+      
         <ul className="hidden md:flex gap-9 list-none">
           {["Work", "Styles", "Reels", "Studio"].map((l) => (<li key={l}>
               <a href={`#${l.toLowerCase()}`} className={`text-[11px] tracking-[0.2em] uppercase transition-colors ${activeSection === l.toLowerCase() ? "text-ink" : "text-muted-foreground hover:text-ink"}`}>
@@ -161,19 +151,19 @@ export default function App() {
             </li>))}
         </ul>
 
-        {/* Desktop Book Now */}
+    
         <a href="#booking" className="hidden md:inline-block border border-ink text-ink px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase hover:bg-ink hover:text-primary-foreground transition-all hover:ink-glow">
           Book Now
         </a>
 
-        {/* Mobile Hamburger */}
+      
         <button className="md:hidden flex flex-col gap-1.5 p-2" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation menu" aria-expanded={menuOpen} aria-controls="mobile-menu">
           <span className="block w-5 h-px bg-white"/>
           <span className="block w-5 h-px bg-white"/>
           <span className="block w-5 h-px bg-white"/>
         </button>
 
-        {/* Mobile Dropdown */}
+        
         {menuOpen && (<div id="mobile-menu" className="absolute top-full left-0 right-0 bg-background/95 flex flex-col items-center gap-6 py-8 md:hidden">
             {["Work", "Styles", "Reels", "Studio"].map((l) => (<a key={l} href={`#${l.toLowerCase()}`} className="text-muted-foreground text-[11px] tracking-[0.2em] uppercase" onClick={() => setMenuOpen(false)}>
                 {l}
@@ -184,7 +174,7 @@ export default function App() {
           </div>)}
       </nav>
 
-      {/* HERO */}
+      
       <section id="hero" className="min-h-screen flex items-center relative overflow-hidden px-6 md:px-12">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_50%,oklch(0.58_0.19_25/0.15),transparent_60%),radial-gradient(ellipse_at_20%_80%,oklch(0.58_0.19_25/0.07),transparent_50%)]"/>
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(oklch(0.58_0.19_25/0.05)_1px,transparent_1px),linear-gradient(90deg,oklch(0.58_0.19_25/0.05)_1px,transparent_1px)] bg-size-[80px_80px]"/>
@@ -228,7 +218,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* MARQUEE STRIP */}
+      
       <section aria-label="Studio highlights" className="bg-black border-y border-ink/30 overflow-hidden py-5">
         <div className="flex whitespace-nowrap marquee-track">
           {Array.from({ length: 2 }).map((_, dup) => (<div key={dup} className="flex shrink-0 items-center" aria-hidden={dup === 1}>
@@ -242,10 +232,10 @@ export default function App() {
         </div>
       </section>
 
-      {/* ABOUT */}
+      
       <AboutSection />
 
-      {/* STATS */}
+    
       <section className="py-20 px-6 md:px-12 border-y border-ink/40 flex justify-center items-center gap-8 md:gap-0 flex-wrap md:flex-nowrap bg-linear-to-r from-transparent via-ink/5 to-transparent max-w-6xl mx-auto">
         {[
             ["10+", "Years"],
@@ -262,13 +252,13 @@ export default function App() {
           </div>))}
       </section>
 
-      {/* GALLERY */}
+    
       <section id="work">
       <Gallery />
       </section>
       
     <Artists />
-      {/* SERVICES */}
+      
       <section id="styles" className="py-24 px-6 md:px-12 bg-card relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-accent text-[200px] md:text-[300px] text-ink/5 pointer-events-none whitespace-nowrap tracking-[0.2em]">
           TATTOO
@@ -330,10 +320,10 @@ export default function App() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+      
       <Testimonials />
 
-      {/* REELS */}
+      
       <section id="reels" className="py-24 px-6 md:px-12 bg-background">
         <header className="text-center mb-16 reveal">
           <span className="text-[10px] tracking-[0.4em] text-ink uppercase block mb-4">In Motion</span>
@@ -357,7 +347,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* BOOKING */}
+      
       <section id="booking" className="py-24 px-6 md:px-12 bg-card">
         <div className="max-w-2xl mx-auto">
           <header className="text-center mb-12 reveal">
@@ -399,7 +389,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* LOCATION */}
+  
       <section id="studio" className="py-20 px-6 md:px-12 border-t border-border flex justify-center gap-12 md:gap-20 flex-wrap items-center">
         <div className="max-w-md reveal">
           <h3 className="font-display text-xl md:text-2xl mb-4">Find the Studio</h3>
@@ -422,7 +412,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* FOOTER */}
+      
       <footer className="py-10 px-6 md:px-12 border-t border-border flex justify-between items-center flex-wrap gap-5 bg-card">
         <div className="font-display text-xs tracking-[0.25em]">
           TATTOO<span className="text-ink">INK</span>FIXERS
@@ -449,7 +439,7 @@ export default function App() {
 
 
 
-    {/* Floating WhatsApp */}
+    
     <a href="https://wa.me/919354714279?text=Hi%20TattooInkFixers!" target="_blank" rel="noopener noreferrer" aria-label="Chat with TattooInkFixers on WhatsApp – Tattoo Studio Noida" className="fixed bottom-7 right-7 z-40 flex items-center gap-2 bg-[#25D366] text-white px-5 py-4 rounded-full shadow-[0_4px_24px_rgba(37,211,102,0.4)] text-sm hover:px-6 hover:shadow-[0_6px_32px_rgba(37,211,102,0.6)] transition-all">
   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white">
     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>

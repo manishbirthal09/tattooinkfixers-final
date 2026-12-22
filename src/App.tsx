@@ -7,10 +7,7 @@ import Artists from "./components/Artists";
 import heroImg from "./assets/webp/hero-image.webp";
 import tigerImg from "./assets/webp/tattoo-tiger.webp";
  import piercing1 from "./assets/webp/piercing-noida-1.webp";
-// import lionImg from "./assets/webp/tattoo-lion.webp";
-// import treeImg from "./assets/webp/tattoo-tree.webp";
-// import galaxyImg from "./assets/webp/tattoo-galaxy.webp";
-// import trishulImg from "./assets/webp/tattoo-trishul.webp";
+
 import logoCat from "./assets/webp/logo-cat.webp";
 import studio1 from "./assets/webp/studio-1.webp";
 import studio2 from "./assets/webp/studio-2.webp";
@@ -27,14 +24,7 @@ const MARQUEE_ITEMS = [
   "Transform",
 ];
 
-// type Tile = { src: string; style: string; title: string; year: string; area: string; featured?: boolean };
-// const PORTFOLIO: Tile[] = [
-//   { src: tigerImg,   style: "Black & Grey · Realism", title: "Roaring Tiger",   year: "'25", area: "md:col-start-1 md:col-end-8  md:row-start-1 md:row-end-7",  featured: true },
-//   { src: lionImg,    style: "Geometric",              title: "Lion of Light",   year: "'25", area: "md:col-start-9 md:col-end-13 md:row-start-2 md:row-end-9" },
-//   { src: trishulImg, style: "Mythological",           title: "Maa Trishul",     year: "'24", area: "md:col-start-1 md:col-end-4  md:row-start-7 md:row-end-11" },
-//   { src: galaxyImg,  style: "Watercolor",             title: "Cosmic Trishul",  year: "'24", area: "md:col-start-4 md:col-end-7  md:row-start-7 md:row-end-11" },
-//   { src: treeImg,    style: "Abstract · Music",       title: "Tree of Sound",   year: "'25", area: "md:col-start-7 md:col-end-13 md:row-start-9 md:row-end-11" },
-// ];
+
 
 const SERVICES = [
   { n: "01", name: "Custom Tattoo",    subtitle: "Fine Line · Realism · Portrait", img: tigerImg },
@@ -158,7 +148,7 @@ useEffect(() => {
       />
       <CursorFollower />
 
-      {/* NAV */}
+      
       <nav className="fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-5 flex justify-between items-center bg-linear-to-b from-background/95 to-transparent">
         <a href="#hero" className="flex items-center gap-2.5">
           <img src={logoCat} alt="TattooInkFixers logo" className="h-8 w-8 md:h-9 md:w-9 object-contain" style={{ filter: "invert(1)" }} />
@@ -167,7 +157,7 @@ useEffect(() => {
           </span>
         </a>
 
-        {/* Desktop Nav Links */}
+        
         <ul className="hidden md:flex gap-9 list-none">
           {["Work", "Styles", "Reels", "Studio"].map((l) => (
             <li key={l}>
@@ -181,7 +171,7 @@ useEffect(() => {
           ))}
         </ul>
 
-        {/* Desktop Book Now */}
+       
         <a
           href="#booking"
           className="hidden md:inline-block border border-ink text-ink px-5 py-2.5 text-[11px] tracking-[0.2em] uppercase hover:bg-ink hover:text-primary-foreground transition-all hover:ink-glow"
@@ -189,7 +179,7 @@ useEffect(() => {
           Book Now
         </a>
 
-        {/* Mobile Hamburger */}
+       
         <button
   className="md:hidden flex flex-col gap-1.5 p-2"
   onClick={() => setMenuOpen(!menuOpen)}
@@ -202,7 +192,7 @@ useEffect(() => {
           <span className="block w-5 h-px bg-white" />
         </button>
 
-        {/* Mobile Dropdown */}
+       
         {menuOpen && (
           <div id="mobile-menu" className="absolute top-full left-0 right-0 bg-background/95 flex flex-col items-center gap-6 py-8 md:hidden">
             {["Work", "Styles", "Reels", "Studio"].map((l) => (
@@ -226,7 +216,7 @@ useEffect(() => {
         )}
       </nav>
 
-      {/* HERO */}
+      
       <section id="hero" className="min-h-screen flex items-center relative overflow-hidden px-6 md:px-12">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_50%,oklch(0.58_0.19_25/0.15),transparent_60%),radial-gradient(ellipse_at_20%_80%,oklch(0.58_0.19_25/0.07),transparent_50%)]" />
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(oklch(0.58_0.19_25/0.05)_1px,transparent_1px),linear-gradient(90deg,oklch(0.58_0.19_25/0.05)_1px,transparent_1px)] bg-size-[80px_80px]" />
@@ -270,7 +260,7 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* MARQUEE STRIP */}
+      
       <section aria-label="Studio highlights" className="bg-black border-y border-ink/30 overflow-hidden py-5">
         <div className="flex whitespace-nowrap marquee-track">
           {Array.from({ length: 6 }).map((_, dup) => (
@@ -288,10 +278,10 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* ABOUT */}
+  
       <AboutSection />
 
-      {/* STATS */}
+      
       <section className="py-20 px-6 md:px-12 border-y border-ink/40 flex justify-center items-center gap-8 md:gap-0 flex-wrap md:flex-nowrap bg-linear-to-r from-transparent via-ink/5 to-transparent max-w-6xl mx-auto">
         {[
           ["10+", "Years"],
@@ -312,13 +302,13 @@ useEffect(() => {
         ))}
       </section>
 
-      {/* GALLERY */}
+
       
       <Gallery />
       
       
 <Artists />
-      {/* SERVICES */}
+      
       <section id="styles" className="py-24 px-6 md:px-12 bg-card relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-accent text-[200px] md:text-[300px] text-ink/5 pointer-events-none whitespace-nowrap tracking-[0.2em]">
           TATTOO
@@ -396,10 +386,10 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+      
       <Testimonials />
 
-      {/* REELS */}
+      
       <section id="reels" className="py-24 px-6 md:px-12 bg-background">
         <header className="text-center mb-16 reveal">
           <span className="text-[10px] tracking-[0.4em] text-ink uppercase block mb-4">In Motion</span>
@@ -427,7 +417,7 @@ useEffect(() => {
             </div>
           ))}
         </div>
-        {/* Instagram Link */}
+  
 <div className="text-center mt-10">
   <a
     href="https://www.instagram.com/tattooinkfixersofficial/"
@@ -441,7 +431,7 @@ useEffect(() => {
 </div>
       </section>
 
-      {/* BOOKING */}
+
       <section id="booking" className="py-24 px-6 md:px-12 bg-card">
         <div className="max-w-2xl mx-auto">
           <header className="text-center mb-12 reveal">
@@ -501,7 +491,7 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* LOCATION */}
+      
       <section id="studio" className="py-20 px-6 md:px-12 border-t border-border flex justify-center gap-12 md:gap-20 flex-wrap items-center">
         <div className="max-w-md reveal">
           <h3 className="font-display text-xl md:text-2xl mb-4">Find the Studio</h3>
@@ -531,7 +521,7 @@ useEffect(() => {
         </div>
       </section>
 
-      {/* FOOTER */}
+
       <footer className="py-10 px-6 md:px-12 border-t border-border flex justify-between items-center flex-wrap gap-5 bg-card">
         <div className="font-display text-xs tracking-[0.25em]">
           TATTOO<span className="text-ink">INK</span>FIXERS
@@ -555,7 +545,7 @@ useEffect(() => {
         <div className="w-full text-center text-[10px] tracking-[0.2em] text-muted-foreground/50 border-t border-border/40 pt-5">
           Designed & Developed by{" "}
           <a
-            href="https://www.linkedin.com/in/manish-birthal/"
+            href="https://wa.me/918053067573"
             target="_blank"
             rel="noopener"
             className="text-muted-foreground hover:text-ink transition-colors uppercase tracking-[0.2em]"
@@ -567,7 +557,7 @@ useEffect(() => {
 
 
 
-{/* Floating WhatsApp */}
+
 <a
   href="https://wa.me/919354714279?text=Hi%20TattooInkFixers!"
   target="_blank"
@@ -622,7 +612,7 @@ function AboutSection() {
           <div className="space-y-5 text-sm md:text-[15px] leading-[1.85] text-foreground/75">
             <p>One of the leading custom tattoo studios in Noida.</p>
             <p>
-              Owned and mentored by <span className="text-ink">Ryan Halder</span>, our studio is built on creativity,
+              Owned and mentored by <span className="text-ink">Vikas Halder</span> , our studio is built on creativity,
               precision, and personalized tattoo artistry. With a team of skilled digital and creative artists, we focus on
               creating tattoos that are unique to every individual.
             </p>

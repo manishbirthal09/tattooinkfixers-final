@@ -54,17 +54,7 @@ const REVIEWS = [
 const ROW_1 = REVIEWS.slice(0, 5);
 const ROW_2 = REVIEWS.slice(5, 10);
 
-// function Stars() {
-//   return (
-//     <div className="flex gap-1 mb-3" aria-label="5 stars">
-//       {Array.from({ length: 5 }).map((_, i) => (
-//         <svg key={i} width="14" height="14" viewBox="0 0 24 24" fill="#c0392b">
-//           <path d="M12 2l2.9 7.1L22 10l-5.5 4.8L18.2 22 12 18l-6.2 4 1.7-7.2L2 10l7.1-.9L12 2z" />
-//         </svg>
-//       ))}
-//     </div>
-//   );
-// }
+
 
 function Card({ r }: { r: (typeof REVIEWS)[number] }) {
   const initial = r.name.charAt(0).toUpperCase();
@@ -82,7 +72,7 @@ function Card({ r }: { r: (typeof REVIEWS)[number] }) {
         position: "relative",
       }}
     >
-      {/* Google logo */}
+      
       <div style={{ position: "absolute", top: "16px", right: "16px" }}>
         <svg width="18" height="18" viewBox="0 0 24 24">
           <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
@@ -92,7 +82,7 @@ function Card({ r }: { r: (typeof REVIEWS)[number] }) {
         </svg>
       </div>
 
-      {/* Avatar + Name */}
+      
       <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "12px" }}>
         <div style={{
           width: "40px", height: "40px", borderRadius: "50%",
@@ -108,7 +98,7 @@ function Card({ r }: { r: (typeof REVIEWS)[number] }) {
         </div>
       </div>
 
-      {/* Stars */}
+      
       <div style={{ display: "flex", gap: "2px", marginBottom: "10px" }}>
         {Array.from({ length: 5 }).map((_, i) => (
           <svg key={i} width="16" height="16" viewBox="0 0 24 24" fill="#FBBC05">
@@ -117,7 +107,7 @@ function Card({ r }: { r: (typeof REVIEWS)[number] }) {
         ))}
       </div>
 
-      {/* Review Text */}
+      
       <p style={{
         fontSize: "13px", color: "#3c4043", lineHeight: 1.7,
         display: "-webkit-box", WebkitLineClamp: 4,
@@ -130,84 +120,7 @@ function Card({ r }: { r: (typeof REVIEWS)[number] }) {
 }
 
 
-// function Card({ r }: { r: (typeof REVIEWS)[number] }) {
-//   return (
-//     <article
-//       className="shrink-0 w-[320px] mx-4 group/card transition-all duration-300 hover:-translate-y-1"
-//       style={{
-//         background: "linear-gradient(145deg, #111111 0%, #0d0d0d 100%)",
-//         border: "1px solid #2a0e0e",
-//         borderRadius: "4px",
-//         padding: "28px",
-//         position: "relative",
-//         overflow: "hidden",
-//       }}
-//     >
-//       {/* left accent bar */}
-//       <div
-//         className="absolute left-0 top-0 bottom-0 w-0.75 bg-[#c0392b] opacity-70 group-hover/card:opacity-100 transition-opacity"
-//       />
 
-//       {/* decorative quote */}
-//       <svg
-//         width="32"
-//         height="32"
-//         viewBox="0 0 24 24"
-//         fill="none"
-//         className="mb-3 opacity-20"
-//       >
-//         <path
-//           d="M4 16c0 2.2 1.8 4 4 4s4-1.8 4-4V8H4v8zm10 0c0 2.2 1.8 4 4 4s4-1.8 4-4V8h-8v8z"
-//           fill="#c0392b"
-//         />
-//       </svg>
-
-//       <Stars />
-//       <p
-//         className="italic leading-relaxed"
-//         style={{
-//           fontFamily: "Georgia, serif",
-//           fontSize: "13px",
-//           color: "#c4b5a0",
-//           lineHeight: 1.85,
-//           display: "-webkit-box",
-//           WebkitLineClamp: 4,
-//           WebkitBoxOrient: "vertical",
-//           overflow: "hidden",
-//         }}
-//       >
-//         {r.text}
-//       </p>
-
-//       <div style={{ borderTop: "1px solid #2a0e0e", margin: "18px 0 14px" }} />
-
-//       <div style={{ fontFamily: "Courier New, monospace" }}>
-//         <div
-//           style={{
-//             textTransform: "uppercase",
-//             letterSpacing: "0.25em",
-//             fontSize: "11px",
-//             color: "#f0ebe4",
-//             fontWeight: 600,
-//           }}
-//         >
-//           {r.name}
-//         </div>
-//         <div
-//           style={{
-//             fontSize: "10px",
-//             color: "#8b6b5b",
-//             letterSpacing: "0.2em",
-//             textTransform: "uppercase",
-//             marginTop: "5px",
-//           }}
-//         >
-//           {r.city}
-//         </div>
-//       </div>
-//     </article>
-//   );
-// }
 
 function Row({ items, reverse }: { items: typeof REVIEWS; reverse?: boolean }) {
   const loop = [...items, ...items];
@@ -263,13 +176,13 @@ export function Testimonials() {
           }}
         />
       </header>
-{/* Google Rating Summary */}
+
 <div style={{ textAlign: "center", marginBottom: "40px" }}>
   <div style={{ display: "inline-flex", alignItems: "center", gap: "16px",
     background: "#111", border: "1px solid #2a0e0e",
     borderRadius: "12px", padding: "16px 32px" }}>
     
-    {/* Google G */}
+    
     <svg width="28" height="28" viewBox="0 0 24 24">
       <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
       <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
@@ -277,16 +190,16 @@ export function Testimonials() {
       <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
     </svg>
 
-    {/* Rating */}
+    
     <div>
       <span style={{ fontSize: "32px", fontWeight: 700, color: "#f0ebe4", lineHeight: 1 }}>4.9</span>
       <span style={{ fontSize: "13px", color: "#8b6b5b", marginLeft: "6px" }}>/ 5</span>
     </div>
 
-    {/* Divider */}
+  
     <div style={{ width: "1px", height: "36px", background: "#2a0e0e" }} />
 
-    {/* Stars + count */}
+    
     <div>
       <div style={{ display: "flex", gap: "3px", marginBottom: "4px" }}>
         {Array.from({ length: 5 }).map((_, i) => (
@@ -305,7 +218,7 @@ export function Testimonials() {
         <Row items={ROW_1} />
         <Row items={ROW_2} reverse />
       </div>
-      {/* View All Reviews Button */}
+      
 <div style={{ textAlign: "center", marginTop: "48px" }}>
   <a
     href="https://www.google.com/maps/place/Tattooinkfixers/@28.5703149,77.3245172,17z/data=!4m8!3m7!1s0x390ce44bf76b07dd:0xc46d93ccf270ec1f!8m2!3d28.5703149!4d77.3270921!9m1!1b1!16s%2Fg%2F11c0p_cyq2?authuser=0&entry=ttu"

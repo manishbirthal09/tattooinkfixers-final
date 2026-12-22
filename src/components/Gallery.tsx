@@ -215,7 +215,7 @@ export function Gallery() {
 </h2>
       </header>
 
-      {/* TABS */}
+    
       {openCat === null && (
         <div className="max-w-7xl mx-auto mb-10 flex gap-10 border-b border-ink/20">
           {(["tattoo", "piercing"] as Tab[]).map((t) => (
@@ -240,7 +240,7 @@ export function Gallery() {
         </div>
       )}
 
-      {/* TATTOO TAB */}
+      
       {tab === "tattoo" && openCat === null && (
         
         <div key={tab} className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-5 animate-in fade-in duration-500">
@@ -282,7 +282,7 @@ export function Gallery() {
         </div>
       )}
 
-      {/* CATEGORY DETAIL */}
+    
       {tab === "tattoo" && openCat !== null && (
         <div className="max-w-7xl mx-auto animate-in fade-in duration-500">
           <div className="flex items-center justify-between mb-8 flex-wrap gap-4">
@@ -330,7 +330,7 @@ export function Gallery() {
 
 
 
-{/* PIERCING TAB */}
+
 {tab === "piercing" && (
   <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 animate-in fade-in duration-500">
     {PIERCING_PHOTOS.map((src, i) => (
@@ -348,16 +348,16 @@ export function Gallery() {
           style={{ filter: "grayscale(0.3) brightness(0.7)" }}
         />
 
-        {/* Dark gradient — same as tattoo */}
+        
         <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/30 to-transparent" />
 
-        {/* Red gradient — always visible, same as tattoo */}
+      
         <div
           className="absolute inset-0"
           style={{ background: "linear-gradient(to top, rgba(192,57,43,0.45), transparent 65%)" }}
         />
 
-        {/* Number badge — same as tattoo */}
+        
         <div
           className="absolute top-3 left-3 text-[10px] tracking-[0.3em] text-ink uppercase"
           style={{ fontFamily: "Courier New, monospace" }}
@@ -370,36 +370,7 @@ export function Gallery() {
     ))}
   </div>
 )}
-      {/* PIERCING TAB
-      {tab === "piercing" && (
-        <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 animate-in fade-in duration-500">
-          {PIERCING_PHOTOS.map((src, i) => (
-            <button
-              key={i}
-              data-cursor-hover
-              onClick={() => openLightbox(PIERCING_PHOTOS, i)}
-              className="group relative aspect-4/5 overflow-hidden border border-ink/30 bg-card active:scale-95 transition-transform duration-150"
-            >
-              <img
-                src={src}
-                alt={`Piercing ${i + 1}`}
-                loading="eager"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                style={{ filter: " grayscale(0.3) brightness(0.7)" }}
-              />
-              <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/30 to-transparent" />
-              <div
-                className="absolute inset-0 transition-opacity duration-500 opacity-0 group-hover:opacity-100"
-                style={{
-                  background: "linear-gradient(to top, rgba(192,57,43,0.55) , transparent 70%)",
-                }}
-              />
-            </button>
-          ))}
-        </div>
-      )} */}
-
-      {/* LIGHTBOX */}
+      
       {lightbox && (
   <div
     className="fixed inset-0 z-100 bg-black/95 flex items-center justify-center animate-in fade-in duration-200"
